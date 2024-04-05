@@ -31,11 +31,11 @@ report.html
 /locale
 elasticsearch-*
 config/base.yaml
-/.vscode/
 /coverage
 yarn.lock
 package-lock.json
 pnpm-lock.yaml
+bun.lockb
 .pnpm-debug.log
 components/**/*.js
 components/**/*.jsx
@@ -71,3 +71,4 @@ __image_snapshots__/
 .eslintcache
 .node-version
 .node
+config.bat
